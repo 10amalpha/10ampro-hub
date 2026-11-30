@@ -7,7 +7,7 @@
 //
 // Chart basis: NOS/USD 1D (CoinGecko) · 29 Nov 2026 · C 0.3046 (29 Nov, −2.7% con SOL −1.6% — 1.7×, con el benchmark) — la pausa de cuatro velas (0.3103–0.3132) resuelta abajo sin la barra: 0.3125 (el breakout del 21 Sep) cerrado por 2.5% — fuera de la banda por primera vez —, 0.3093 (el mínimo del 23 Nov) por 1.5%: el cierre más bajo desde antes del breakout; el promedio bajó de $0.444M a $0.423M — la roja pesó menos que la que salió: el octavo paso fuera de la banda, sin confirmar (la regla pedía $0.44M+ rojos) / 0.3042 hoy, domingo ~12:00 UTC (−0.1% con SOL −0.2% — con PUMP la que menos se mueve) · últimas 24 h $0.34M, el 82%; max30 $1.11M (21 Nov) · EMA20 0.3409 (12% arriba) · EMA50 0.3834 · EMA100 0.3838 · EMA200 0.3539 (−1.04%/20d, cayendo más rápido; 16% arriba) · RSI 38.3 (desde 44.5) · MACD histo +0.00063 (positivo por segunda revisión, plano) · motor 2/7 BEAR sin cambio (la 50 sobre la 200, el histograma) · sus líneas cruzadas: la de arriba (0.7365 → 0.4657) en 0.2517, la de abajo (0.2307 → 0.2528) en 0.2757; invalidación 0.38 (desde 0.39), path 0.276 / 0.253 / 0.18 · vol 20d/90d 68% · +4.0% en 7d por la ventana del motor vs SOL −0.2% (por cierres, 0.3276 → 0.3046 = −7.0%) · −27.7% en 30d; mcap ~$30.5M
 // "Última actualización" shown in the NOS page header (SEED.reviewed in page.jsx): set on EVERY daily run, even when TA below is untouched.
-export const REVIEWED = '29 Nov 2026';
+export const REVIEWED = '30 Nov 2026';
 export const TA = {
   reviewed: '29 Nov 2026',
   bias: 'BEARISH',

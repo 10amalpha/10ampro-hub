@@ -98,6 +98,7 @@ const WATCHLIST = [
   { ticker: 'BE', name: 'Bloom Energy', emoji: '🔋' },
   { ticker: 'IREN', name: 'IREN', emoji: '🏭' },
   { ticker: 'SPCX', name: 'SpaceX', emoji: '🚀' },
+  { ticker: 'ANT', name: 'Anthropic', emoji: '🤖' },
   // Biology Is Code basket (HIMS and QSI already above). Keep in sync with BIO_META in app/HubClient.jsx.
   { ticker: 'TEM', name: 'Tempus AI', emoji: '🧬', bio: true },
   { ticker: 'IBRX', name: 'ImmunityBio', emoji: '🧬', bio: true },

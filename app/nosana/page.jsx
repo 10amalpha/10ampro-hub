@@ -627,7 +627,7 @@ export default function NosanaTelemetry() {
         const px = d?.price; const st = chain?.staking; const ho = chain?.holders;
         const inv = px != null && (BEAR ? px > TA.invalidation.level : px < TA.invalidation.level);
         const supLine = (() => { const a = TA.structure.support.a, b = TA.structure.support.b; const m = (b[1] - a[1]) / (b[0] - a[0]); return a[1] + m * (Date.now() - a[0]); })();
-        const zone = px == null ? null : px >= 0.85 ? 'target' : px > 0.7365 ? 'extended' : px >= TA.invalidation.level ? 'breakout' : px > 0.3281 ? 'failed' : 'broken';
+        const zone = px == null ? null : px >= 0.85 ? 'target' : px > 0.7365 ? 'extended' : px >= TA.invalidation.level ? 'breakout' : px > 0.2675 ? 'failed' : 'broken';
         const Z = zones(supLine);
         const z = zone ? Z[zone] : ['CARGANDO', 'var(--text-muted)', ''];
         const B = ({ c, children }) => <div style={{ display: 'flex', gap: 8, fontSize: 11.5, lineHeight: 1.5, marginTop: 4 }}><span style={{ color: c, fontWeight: 800 }}>›</span><span>{children}</span></div>;

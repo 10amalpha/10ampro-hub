@@ -1,2 +1,2 @@
 // Date of the last editor TA pass — the `updated` field of every entry in ta.editor.{a,b,c}.js. Set it to the data's asOf date (D Mon YYYY) on every refresh.
-export const U = '4 Dec 2026';
+export const U = '7 Dec 2026';

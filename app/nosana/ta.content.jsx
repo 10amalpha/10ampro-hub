@@ -7,7 +7,7 @@
 //
 // Chart basis: NOS/USD 1D (CoinGecko) · 7 Dec 2026 · C 0.2743 (7 Dic, +12.8% con SOL +8.1% — propia, 1.6×: la segunda mejor de la página después de MET) — 0.2528 (el toque de agosto) recuperado por 8.5%, 0.2675 (el origen del impulso, el +3M) recuperado por 2.5% — fuera de la banda del 1%, sin la barra: el promedio bajó de $0.4386M a $0.4373M — el séptimo rebote pasando el nivel perdido sin comprador; antes 0.2432 (6 Dic, −3.8% con SOL −1.7% — el toque de agosto cerrado, el de julio empatado, la quinta barra roja) / 0.3009 hoy, lunes ~12:00 UTC (+9.7% con SOL +0.5% — propia, la mejor de la página: 0.2774 (la línea del motor) y ~0.29 (la de esta página) recuperadas en vivo, 0.3125 a 3.9%, 0.3228 a 7.3%) · últimas 24 h $0.493M, el 113%, el 38% de los $1.3M; max30 $1.11M (21 Nov) · EMA20 0.31 (3% arriba) · EMA50 0.3569 · EMA100 0.3695 · EMA200 0.3481 (−2.6%/20d, más rápido por quinta revisión; 16% arriba) · RSI 42.9 (desde 35.6) · MACD histo +0.0012 (positivo por primera vez desde el 21 Nov) · motor 2/7 BEAR desde 1/7 STRONG BEAR (la 50 sobre la 200 a 2.5% y el histograma) · sus líneas cruzadas: la de arriba (0.7365 → 0.4657) en 0.1819, la de abajo (0.2307 → 0.2528) en 0.2774 — recuperada en vivo; invalidación 0.376 (desde 0.327 — ahora sobre la de esta página), path 0.277 / 0.253 / 0.204 · vol 20d/90d 69% · −3.2% en 7d por la ventana del motor vs SOL −14.4% · −31% en 30d; mcap ~$30M
 // "Última actualización" shown in the NOS page header (SEED.reviewed in page.jsx): set on EVERY daily run, even when TA below is untouched.
-export const REVIEWED = '10 Dec 2026';
+export const REVIEWED = '11 Dec 2026';
 export const TA = {
   reviewed: '7 Dec 2026',
   bias: 'BEARISH',
